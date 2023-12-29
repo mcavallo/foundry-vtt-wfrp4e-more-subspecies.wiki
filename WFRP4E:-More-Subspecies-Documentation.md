@@ -1,0 +1,1 @@
+- [Settings](https://github.com/mcavallo/foundry-vtt-wfrp4e-more-subspecies/wiki/Settings)
