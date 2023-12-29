@@ -4,4 +4,16 @@ The module has a settings page that you can use to customize the experience to y
 
 # Available Settings
 
-WIP
+### `Enabled Datasets`
+
+Allows configuring the available datasets that will be used during character generation. When you first install the module, you need to decide what you want to enable.
+
+**Warning:** Changing the available datasets during character generation can lead to issues. Please make sure to <u>always do it beforehand</u>.
+
+### `Replace RAW data`
+
+Allows configuring if the homebrew subspecies should replace the RAW subspecies completely. By default, they will be used alongside each other (even if there are duplications).
+
+### `Debug Mode`
+
+Allows configuring if the module should log debug information to the browser console.
