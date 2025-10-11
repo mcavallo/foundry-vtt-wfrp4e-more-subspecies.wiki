@@ -341,4 +341,6 @@ Core datasets are the predefined collections of homebrew subspecies included wit
 
 # Custom Datasets
 
-Custom datasets allow you to add your own homebrew subspecies to the module. When importing a custom dataset, the module checks that it matches the required format and provides detailed feedback on any issues, helping you ensure your additions are correctly structured before use.
+Custom datasets allow you to add your own homebrew subspecies to the module. Datasets are JSON files following a specific format. When importing a custom dataset, the module checks that it matches this format and provides detailed feedback on any issues, helping you ensure your additions are correctly structured before use.
+
+The best way to create your custom datasets is to use one of the existing files in the [data](https://github.com/mcavallo/foundry-vtt-wfrp4e-more-subspecies/tree/master/src/data) directory as a template. The **dataset id**, as well as all of your **subspecies ids**, must be unique to avoid conflicts.
