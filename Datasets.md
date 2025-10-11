@@ -374,6 +374,10 @@ This is the expected shape of a dataset file:
 
 ### Species
 
+The `species` field is expected to be one of the known species. Please note that you need the corresponding WFRP4E premium modules to fully utilize species that are not included in the core WFRP4E module.
+
+#### Supported species
+
 At this time, the only supported species are:
 
 - Human (`human`)
@@ -385,15 +389,36 @@ At this time, the only supported species are:
 - Ogre (`ogre`)
 - Familiar (`familiar`)
 
-**Type:**
+#### Type
+
 `'dwarf' | 'helf' | 'welf' | 'familiar' | 'gnome' | 'halfling' | 'human' | 'ogre'`
 
-Please note that you need the corresponding WFRP4E modules to fully utilize species that are not included in the core WFRP4E module.
+### Skills
 
-### Skills (`Array<string>`)
+The list of skills is expected to have skill names typed exactly as they appear in the WFRP4E system. Capitalization is important, and grouped skills are fully supported.
 
-The list of skills is presented as a `string[]`
+#### Type
 
-**Type:**
-`'dwarf' | 'helf' | 'welf' | 'familiar' | 'gnome' | 'halfling' | 'human' | 'ogre'`
-### Talents (`Array<number|string>`)
+`Array<string>`
+
+### Talents
+
+The list of talents is expected to have talent names typed exactly as they appear in the WFRP4E system. Capitalization is important. The rules that the WFRP4E system uses are the following:
+
+| Value | Result |
+| ----- | ------ |
+| Single talent | Specified talent as a mandatory choice |
+| Comma separated list of talents or the `random[<NUMBER>]` keyword  | Optional choice between the specified talents, or a `<NUMBER>` of additional random talents |
+| Number | Number of random talents |
+
+#### Examples
+
+| Value | Result |
+| ----- | ------ |
+| `["Doomed", "Sharp, Suave", 3]` | **Doomed** + **Sharp** or **Suave** + 3 Random talents |
+| `["Doomed, random[1]", "Savvy, Sharp", 3]` | **Doomed** or 1 Additional random talent + **Savvy** or **Sharp** + 3 Random talents |
+| `["Doomed", "Sharp", "Marksman", 2]` | **Doomed** + **Sharp** + **Marksman** + 2 Random talents |
+
+#### Type
+
+``Array<number|string>``
