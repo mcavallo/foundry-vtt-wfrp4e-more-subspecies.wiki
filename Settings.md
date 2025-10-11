@@ -20,6 +20,8 @@ This setting hides the RAW subspecies in the WFRP 4E character generator. Useful
 
 This setting enables the custom styles for the WFRP 4E character generator, that helps to distinguish RAW subspecies from homebrew ones.
 
+![custom-styles](https://github.com/user-attachments/assets/8cd4d850-818a-4800-a9f8-ac06e7c9f25f)
+
 ### `Debug Mode`
 
 This setting lets you configure if the module should log debug messages to the browser console.
