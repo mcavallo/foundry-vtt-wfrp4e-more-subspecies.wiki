@@ -10,7 +10,7 @@ This setting lets you configure the subspecies that can be used during character
 
 <strong>Warning:</strong> Changing your datasets during character generation can cause issues. Please make sure to <u>do it beforehand</u>
 
-![configure-datasets](https://github.com/mcavallo/foundry-vtt-wfrp4e-more-subspecies/assets/697518/2280e043-3614-4557-acc0-42e8f27e4edf)
+![manage-datasets](https://github.com/user-attachments/assets/afc8a850-ffc7-48d4-ac17-28fbedb33bc0)
 
 ### `Hide RAW subspecies`
 
