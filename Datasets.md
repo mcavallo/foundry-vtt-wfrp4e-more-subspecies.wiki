@@ -346,3 +346,54 @@ Custom datasets allow you to add your own homebrew subspecies to the module. Dat
 ![import_validation](https://github.com/user-attachments/assets/03d45d8c-80a5-4e00-bd42-afe54811f80b)
 
 The best way to create your custom datasets is to use one of the existing files in the [data](https://github.com/mcavallo/foundry-vtt-wfrp4e-more-subspecies/tree/master/src/data) directory as a template. The **dataset id**, as well as all of your **subspecies ids**, must be unique to avoid conflicts.
+
+## Format
+
+This is the expected shape of a dataset file:
+
+```jsonc
+{
+  "id": "your-unique-id",
+  "name": "Your Dataset",
+  "species": "human",
+  "entries": [
+    {
+      "id": "your-unique-subspecies-id",
+      "name": "your Subspecies",
+      "skills": [
+        // ...
+      ],
+      "talents": [
+        // ...
+      ]
+    },
+    // ...
+  ]
+}
+```
+
+### Species
+
+At this time, the only supported species are:
+
+- Human (`human`)
+- Dwarf (`dwarf`)
+- High Elf (`helf`)
+- Wood Elf (`welf`)
+- Gnome (`gnome`)
+- Halfling (`halfling`)
+- Ogre (`ogre`)
+- Familiar (`familiar`)
+
+**Type:**
+`'dwarf' | 'helf' | 'welf' | 'familiar' | 'gnome' | 'halfling' | 'human' | 'ogre'`
+
+Please note that you need the corresponding WFRP4E modules to fully utilize species that are not included in the core WFRP4E module.
+
+### Skills (`Array<string>`)
+
+The list of skills is presented as a `string[]`
+
+**Type:**
+`'dwarf' | 'helf' | 'welf' | 'familiar' | 'gnome' | 'halfling' | 'human' | 'ogre'`
+### Talents (`Array<number|string>`)
