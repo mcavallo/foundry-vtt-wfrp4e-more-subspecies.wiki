@@ -4,7 +4,7 @@ Core datasets are the predefined collections of homebrew subspecies included wit
 
 ## Bretonnian Humans
 
-### Bretonnian
+### Bretonnian (Generic)
 
 |    |    |
 | :- | :- |
@@ -126,7 +126,7 @@ Core datasets are the predefined collections of homebrew subspecies included wit
 
 ## Estalian Humans
 
-### Estalian
+### Estalian (Generic)
 
 |    |    |
 | :- | :- |
@@ -298,7 +298,7 @@ Core datasets are the predefined collections of homebrew subspecies included wit
 
 ## Kislevite Humans
 
-### Kislevite
+### Kislevite (Generic)
 
 |    |    |
 | :- | :- |
@@ -332,7 +332,7 @@ Core datasets are the predefined collections of homebrew subspecies included wit
 
 ## Tilean Humans
 
-### Tilean
+### Tilean (Generic)
 
 |    |    |
 | :- | :- |
