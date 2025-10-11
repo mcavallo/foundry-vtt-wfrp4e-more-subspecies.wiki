@@ -4,9 +4,9 @@ The module has a settings page that you can use to customize the experience to y
 
 # Available Settings
 
-### `Enabled Datasets`
+### `Configure Datasets`
 
-Allows configuring the available datasets that will be used during character generation. When you first install the module, you need to decide what you want to enable.
+This setting lets you configure the subspecies that can be used during character generation. By default, none of the subspecies included in the module are enabled. You can also import and use your own custom datasets.
 
 **Warning:** Changing the available datasets during character generation can lead to issues. Please make sure to <u>always do it beforehand</u>.
 
